@@ -51,8 +51,8 @@ It enables **Farmers** to list products, **Consumers** to place orders, and supp
 
 ### 1. Clone the Repository
 ```bash
-git clone https://github.com/your-username/greensource.git
-cd greensource
+git clone https://github.com/sujanps2003/GreenSource-A-Microservices-based-Agriculture-Marketplace.git
+cd GreenSource-A-Microservices-based-Agriculture-Marketplace
 ```
 ### 2. Configure MySQL Database
 Each service requires its own database:
