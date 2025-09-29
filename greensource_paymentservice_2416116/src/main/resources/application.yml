@@ -1,0 +1,63 @@
+server:
+  port: 8085
+
+spring:
+  application:
+    name: paymentservice
+  
+
+  datasource:
+    url: jdbc:mysql://localhost:3306/greensource_paymentdb
+    username: root
+    password: sujan2503
+    driver-class-name: com.mysql.cj.jdbc.Driver
+
+  
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.MySQLDialect
+    show-sql: true
+
+
+eureka:
+  client:
+    service-url:
+      defaultZone: http://localhost:8761/eureka/
+  instance:
+    prefer-ip-address: false
+    hostname: localhost
+
+# Feign client configuration
+feign:
+  client:
+    config:
+      default:
+        connect-timeout: 5000
+        read-timeout: 10000
+        logger-level: basic
+  hystrix:
+    enabled: false  # Disable Hystrix for now, can be enabled later for circuit breaker pattern
+
+# Actuator configuration
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info
+  endpoint:
+    health:
+      show-details: always
+
+# Logging configuration for Feign
+logging:
+  level:
+    com.vilt.tapti.client: DEBUG
+
+# JWT Configuration
+jwt:
+  secret: OurSuperSecureJwtSecretKeyForGreenSourceProjectCts_2025
+  expiration: 86400000  # 24 hours in milliseconds
