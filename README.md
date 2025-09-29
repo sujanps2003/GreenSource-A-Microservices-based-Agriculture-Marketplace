@@ -13,7 +13,7 @@ It enables **Farmers** to list products, **Consumers** to place orders, and supp
 - **API Gateway** → Single entry point; routes requests; validates tokens.  
 
 ## 🏗️ Architecture
-![Architecture Diagram](images/diagram1.png)
+![Architecture Diagram](images/images_diagram1.png)
 
 ## 📦 Dependencies (Key from each pom.xml)
 ### ✅ Common Across Services
